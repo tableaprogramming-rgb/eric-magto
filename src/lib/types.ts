@@ -1,0 +1,102 @@
+export type Category =
+  | "education"
+  | "academic"
+  | "teaching"
+  | "work"
+  | "research"
+  | "advisory"
+  | "mentoring"
+  | "judging"
+  | "training";
+
+export interface DetailItem {
+  text: string;
+  subItems?: string[];
+}
+
+export interface TimelineEntry {
+  id: string;
+  category: Category;
+  title: string;
+  subtitle?: string;
+  startYear: number;
+  endYear: number | "present";
+  summary: string;
+  details?: DetailItem[];
+  tags?: string[];
+  link?: { label: string; url: string };
+}
+
+export interface CategoryMeta {
+  label: string;
+  dot: string;
+  chipActive: string;
+  chipInactive: string;
+  badge: string;
+}
+
+export const CATEGORY_META: Record<Category, CategoryMeta> = {
+  education: {
+    label: "Education",
+    dot: "bg-indigo-500",
+    chipActive: "bg-indigo-600 text-white border-indigo-600",
+    chipInactive: "bg-white text-indigo-700 border-indigo-200 hover:bg-indigo-50",
+    badge: "bg-indigo-50 text-indigo-700 ring-1 ring-inset ring-indigo-600/20",
+  },
+  academic: {
+    label: "Academic Appointment",
+    dot: "bg-violet-500",
+    chipActive: "bg-violet-600 text-white border-violet-600",
+    chipInactive: "bg-white text-violet-700 border-violet-200 hover:bg-violet-50",
+    badge: "bg-violet-50 text-violet-700 ring-1 ring-inset ring-violet-600/20",
+  },
+  teaching: {
+    label: "Teaching",
+    dot: "bg-blue-500",
+    chipActive: "bg-blue-600 text-white border-blue-600",
+    chipInactive: "bg-white text-blue-700 border-blue-200 hover:bg-blue-50",
+    badge: "bg-blue-50 text-blue-700 ring-1 ring-inset ring-blue-600/20",
+  },
+  work: {
+    label: "Professional Experience",
+    dot: "bg-emerald-500",
+    chipActive: "bg-emerald-600 text-white border-emerald-600",
+    chipInactive: "bg-white text-emerald-700 border-emerald-200 hover:bg-emerald-50",
+    badge: "bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-600/20",
+  },
+  research: {
+    label: "Research",
+    dot: "bg-amber-500",
+    chipActive: "bg-amber-600 text-white border-amber-600",
+    chipInactive: "bg-white text-amber-700 border-amber-200 hover:bg-amber-50",
+    badge: "bg-amber-50 text-amber-700 ring-1 ring-inset ring-amber-600/20",
+  },
+  advisory: {
+    label: "Capstone & Thesis Advisory",
+    dot: "bg-rose-500",
+    chipActive: "bg-rose-600 text-white border-rose-600",
+    chipInactive: "bg-white text-rose-700 border-rose-200 hover:bg-rose-50",
+    badge: "bg-rose-50 text-rose-700 ring-1 ring-inset ring-rose-600/20",
+  },
+  mentoring: {
+    label: "Mentoring",
+    dot: "bg-cyan-500",
+    chipActive: "bg-cyan-600 text-white border-cyan-600",
+    chipInactive: "bg-white text-cyan-700 border-cyan-200 hover:bg-cyan-50",
+    badge: "bg-cyan-50 text-cyan-700 ring-1 ring-inset ring-cyan-600/20",
+  },
+  judging: {
+    label: "Judging",
+    dot: "bg-fuchsia-500",
+    chipActive: "bg-fuchsia-600 text-white border-fuchsia-600",
+    chipInactive: "bg-white text-fuchsia-700 border-fuchsia-200 hover:bg-fuchsia-50",
+    badge: "bg-fuchsia-50 text-fuchsia-700 ring-1 ring-inset ring-fuchsia-600/20",
+  },
+  training: {
+    label: "Training & Development",
+    dot: "bg-slate-500",
+    chipActive: "bg-slate-600 text-white border-slate-600",
+    chipInactive: "bg-white text-slate-700 border-slate-200 hover:bg-slate-50",
+    badge: "bg-slate-50 text-slate-700 ring-1 ring-inset ring-slate-600/20",
+  },
+};
