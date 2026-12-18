@@ -1,9 +1,9 @@
 export type Category =
-  | "education"
   | "academic"
   | "teaching"
   | "work"
   | "research"
+  | "patent"
   | "advisory"
   | "mentoring"
   | "judging"
@@ -36,13 +36,6 @@ export interface CategoryMeta {
 }
 
 export const CATEGORY_META: Record<Category, CategoryMeta> = {
-  education: {
-    label: "Education",
-    dot: "bg-indigo-500",
-    chipActive: "bg-indigo-600 text-white border-indigo-600",
-    chipInactive: "bg-white text-indigo-700 border-indigo-200 hover:bg-indigo-50",
-    badge: "bg-indigo-50 text-indigo-700 ring-1 ring-inset ring-indigo-600/20",
-  },
   academic: {
     label: "Academic Appointment",
     dot: "bg-violet-500",
@@ -70,6 +63,13 @@ export const CATEGORY_META: Record<Category, CategoryMeta> = {
     chipActive: "bg-amber-600 text-white border-amber-600",
     chipInactive: "bg-white text-amber-700 border-amber-200 hover:bg-amber-50",
     badge: "bg-amber-50 text-amber-700 ring-1 ring-inset ring-amber-600/20",
+  },
+  patent: {
+    label: "Patent / IP",
+    dot: "bg-orange-500",
+    chipActive: "bg-orange-600 text-white border-orange-600",
+    chipInactive: "bg-white text-orange-700 border-orange-200 hover:bg-orange-50",
+    badge: "bg-orange-50 text-orange-700 ring-1 ring-inset ring-orange-600/20",
   },
   advisory: {
     label: "Capstone & Thesis Advisory",

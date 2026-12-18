@@ -11,6 +11,16 @@ export const profile = {
     { label: "github.com/tableaprogramming-rgb", url: "https://github.com/tableaprogramming-rgb" },
   ],
   researchInterests: ["Machine Learning", "Natural Language Processing", "Linguistics Computing"],
+  education: {
+    degree: "Bachelor of Science in Computer Science",
+    school: "University of San Jose-Recoletos, Cebu City",
+    meta: "Graduated October 15, 2016, Autonomous Status",
+    gpa: "Weighted GPA: 1.77",
+    coursework:
+      "Artificial Intelligence, Data Science and Analytics, Software Engineering and Design, Research Methods in Computing, Natural Language Processing, Technopreneurship, Data Structures and Algorithms, Systems Analysis and Design, Compiler Design, Theory of Automata and Formal Languages; capstone: Special IT Project",
+    certification: "Philippine Information Technology General Certification Examination (Phil-IT GCE)",
+    link: { label: "usjr.edu.ph", url: "https://usjr.edu.ph/" },
+  },
   technicalSkills: [
     { group: "Languages and Frameworks", items: ["Python", "Django", "Flask", "C", "C#", "JavaScript"] },
     { group: "Databases", items: ["PostgreSQL", "MySQL"] },
@@ -24,24 +34,6 @@ export const profile = {
 };
 
 export const timelineEntries: TimelineEntry[] = [
-  // Education
-  {
-    id: "edu-bscs",
-    category: "education",
-    title: "Bachelor of Science in Computer Science",
-    subtitle: "University of San Jose-Recoletos, Cebu City",
-    startYear: 2012,
-    endYear: 2016,
-    summary: "Graduated October 15, 2016, Autonomous Status. Weighted GPA: 1.77.",
-    details: [
-      {
-        text: "Relevant coursework: Artificial Intelligence, Data Science and Analytics, Software Engineering and Design, Research Methods in Computing, Natural Language Processing, Technopreneurship, Data Structures and Algorithms, Systems Analysis and Design, Compiler Design, Theory of Automata and Formal Languages; capstone: Special IT Project",
-      },
-      { text: "Certification: Philippine Information Technology General Certification Examination (Phil-IT GCE)" },
-    ],
-    link: { label: "usjr.edu.ph", url: "https://usjr.edu.ph/" },
-  },
-
   // Academic appointment
   {
     id: "academic-usjr",
@@ -354,6 +346,23 @@ export const timelineEntries: TimelineEntry[] = [
       },
       {
         text: "An Analytics-Driven Decision Support System for Talent Acquisition and Selection (MS Data Science capstone, Asian Institute of Management, 2020), covering personality prediction, a job recommender system, and performance/absenteeism prediction: coordinated data collection and requirements between Geniihut and the research team",
+      },
+    ],
+  },
+
+  // Patent / intellectual property
+  {
+    id: "patent-payruler-ai",
+    category: "patent",
+    title: "Intellectual Property Submission — AI Research Initiatives for Payruler",
+    subtitle: "Geniihut Technologies",
+    startYear: 2018,
+    endYear: 2022,
+    summary:
+      "Led three AI research initiatives for Payruler from concept through proof-of-concept to formal intellectual property submission.",
+    details: [
+      {
+        text: "Oversaw requirements, design validation, and cross-functional coordination across the project lifecycle for all three initiatives, carrying each through to intellectual property submission",
       },
     ],
   },

@@ -34,6 +34,31 @@ export default function Sidebar() {
       </div>
 
       <section>
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-zinc-500">Education</h2>
+        <div className="mt-2 space-y-1 text-sm text-zinc-700">
+          <p className="font-medium text-zinc-900">
+            {profile.education.link ? (
+              <a
+                href={profile.education.link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                {profile.education.degree}
+              </a>
+            ) : (
+              profile.education.degree
+            )}
+          </p>
+          <p className="text-zinc-600">{profile.education.school}</p>
+          <p className="text-xs text-zinc-500">{profile.education.meta}</p>
+          <p>{profile.education.gpa}</p>
+          <p className="text-zinc-600">{profile.education.coursework}</p>
+          <p className="text-zinc-600">Certification: {profile.education.certification}</p>
+        </div>
+      </section>
+
+      <section>
         <h2 className="text-xs font-semibold uppercase tracking-wider text-zinc-500">Research Interests</h2>
         <p className="mt-2 text-sm text-zinc-700">{profile.researchInterests.join(", ")}</p>
       </section>
