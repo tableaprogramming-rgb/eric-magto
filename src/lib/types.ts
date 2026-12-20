@@ -12,6 +12,8 @@ export type Category =
 export interface DetailItem {
   text: string;
   subItems?: string[];
+  /** Calendar year this specific item belongs to, used to group bullet-style tabs by year (e.g. one teaching entry's individual terms). */
+  year?: number;
 }
 
 export interface TimelineEntry {

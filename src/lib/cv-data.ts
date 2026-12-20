@@ -63,10 +63,10 @@ export const timelineEntries: TimelineEntry[] = [
     summary: "Office, Spreadsheet, Presentation Tool fundamentals for incoming CS/IT students.",
     tags: ["Office", "Spreadsheet", "Presentation Tool"],
     details: [
-      { text: "1st Sem. 2019-2020 (2 sections)" },
-      { text: "2nd Sem. 2022-2023 (4 sections)" },
-      { text: "1st Sem. 2025-2026 (3 sections)" },
-      { text: "1st Sem. 2026-2027 (1 section)" },
+      { text: "1st Sem. 2019-2020 (2 sections)", year: 2019 },
+      { text: "2nd Sem. 2022-2023 (4 sections)", year: 2022 },
+      { text: "1st Sem. 2025-2026 (3 sections)", year: 2025 },
+      { text: "1st Sem. 2026-2027 (1 section)", year: 2026 },
     ],
   },
   {
@@ -77,7 +77,7 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: "present",
     summary: "Introductory programming in C.",
     tags: ["C"],
-    details: [{ text: "1st Sem. 2026-2027 (2 sections)" }],
+    details: [{ text: "1st Sem. 2026-2027 (2 sections)", year: 2026 }],
   },
   {
     id: "teaching-prog2",
@@ -86,7 +86,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2023,
     endYear: 2024,
     summary: "Continuation of introductory programming.",
-    details: [{ text: "2nd Sem. 2023-2024 (2 sections)" }],
+    details: [{ text: "2nd Sem. 2023-2024 (2 sections)", year: 2023 }],
   },
   {
     id: "teaching-ecprog",
@@ -97,7 +97,7 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: 2026,
     summary: "Summer remedial class for students struggling with Foundations to Programming 1.",
     tags: ["C"],
-    details: [{ text: "Summer 2026 (1 section)" }],
+    details: [{ text: "Summer 2026 (1 section)", year: 2026 }],
   },
   {
     id: "teaching-data-structures",
@@ -108,10 +108,10 @@ export const timelineEntries: TimelineEntry[] = [
     summary: "Linked lists, trees, and complexity analysis in C.",
     tags: ["C", "Linked Lists", "Trees", "Complexity Analysis"],
     details: [
-      { text: "2nd Sem. 2022-2023 (1 section)" },
-      { text: "1st Sem. 2023-2024 (1 section)" },
-      { text: "1st Sem. 2025-2026 (2 sections)" },
-      { text: "2nd Sem. 2025-2026 (1 section)" },
+      { text: "2nd Sem. 2022-2023 (1 section)", year: 2022 },
+      { text: "1st Sem. 2023-2024 (1 section)", year: 2023 },
+      { text: "1st Sem. 2025-2026 (2 sections)", year: 2025 },
+      { text: "2nd Sem. 2025-2026 (1 section)", year: 2025 },
     ],
   },
   {
@@ -121,7 +121,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2022,
     endYear: 2023,
     summary: "Foundational discrete math for computer science majors.",
-    details: [{ text: "2nd Sem. 2022-2023 (1 section)" }],
+    details: [{ text: "2nd Sem. 2022-2023 (1 section)", year: 2022 }],
   },
   {
     id: "teaching-om-elec3",
@@ -131,7 +131,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2022,
     endYear: 2023,
     summary: "Business intelligence tooling within an ERP elective.",
-    details: [{ text: "2nd Sem. 2022-2023 (2 sections)" }],
+    details: [{ text: "2nd Sem. 2022-2023 (2 sections)", year: 2022 }],
   },
   {
     id: "teaching-hci",
@@ -141,7 +141,7 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: 2023,
     summary: "User experience, user-centered design, and fundamental principles of interaction.",
     tags: ["User Experience", "User-Centered Design", "Interaction Design"],
-    details: [{ text: "Summer 2023 (1 section)" }],
+    details: [{ text: "Summer 2023 (1 section)", year: 2023 }],
   },
   {
     id: "teaching-nlp",
@@ -152,9 +152,9 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: "present",
     summary: "Elective covering core natural language processing techniques.",
     details: [
-      { text: "Summer 2023, as CS Elec 4 (1 section)" },
-      { text: "2nd Sem. 2025-2026, as CS Elective 3 (1 section)" },
-      { text: "1st Sem. 2026-2027, as NLP (1 section)" },
+      { text: "Summer 2023, as CS Elec 4 (1 section)", year: 2023 },
+      { text: "2nd Sem. 2025-2026, as CS Elective 3 (1 section)", year: 2025 },
+      { text: "1st Sem. 2026-2027, as NLP (1 section)", year: 2026 },
     ],
   },
   {
@@ -165,7 +165,7 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: 2024,
     summary: "Value proposition design and business model development.",
     tags: ["Value Proposition", "Business Model"],
-    details: [{ text: "1st Sem. 2023-2024 (3 sections)" }],
+    details: [{ text: "1st Sem. 2023-2024 (3 sections)", year: 2023 }],
   },
   {
     id: "teaching-capstone",
@@ -176,8 +176,8 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: 2024,
     summary: "Final IT capstone project sequence.",
     details: [
-      { text: "Summer 2023, as Capstone 1 (1 section)" },
-      { text: "1st Sem. 2023-2024, as Capstone 2 (2 sections)" },
+      { text: "Summer 2023, as Capstone 1 (1 section)", year: 2023 },
+      { text: "1st Sem. 2023-2024, as Capstone 2 (2 sections)", year: 2023 },
     ],
   },
   {
@@ -188,7 +188,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2023,
     endYear: 2024,
     summary: "Final CS thesis sequence.",
-    details: [{ text: "1st Sem. 2023-2024, as Thesis 2 (1 section)" }],
+    details: [{ text: "1st Sem. 2023-2024, as Thesis 2 (1 section)", year: 2023 }],
   },
   {
     id: "teaching-webdev",
@@ -199,8 +199,8 @@ export const timelineEntries: TimelineEntry[] = [
     summary: "HTML, CSS, and JavaScript web development.",
     tags: ["HTML", "CSS", "JavaScript"],
     details: [
-      { text: "1st Sem. 2023-2024, as Spec 1 (2 sections)" },
-      { text: "2nd Sem. 2025-2026, as Spec 2 (1 section)" },
+      { text: "1st Sem. 2023-2024, as Spec 1 (2 sections)", year: 2023 },
+      { text: "2nd Sem. 2025-2026, as Spec 2 (1 section)", year: 2025 },
     ],
   },
   {
@@ -210,7 +210,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2023,
     endYear: 2024,
     summary: "Psychology as applied to information technology contexts.",
-    details: [{ text: "2nd Sem. 2023-2024 (2 sections)" }],
+    details: [{ text: "2nd Sem. 2023-2024 (2 sections)", year: 2023 }],
   },
   {
     id: "teaching-dva",
@@ -220,8 +220,8 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: 2026,
     summary: "Digital visual arts fundamentals.",
     details: [
-      { text: "2nd Sem. 2023-2024 (1 section)" },
-      { text: "2nd Sem. 2025-2026 (1 section)" },
+      { text: "2nd Sem. 2023-2024 (1 section)", year: 2023 },
+      { text: "2nd Sem. 2025-2026 (1 section)", year: 2025 },
     ],
   },
   {
@@ -232,7 +232,7 @@ export const timelineEntries: TimelineEntry[] = [
     endYear: "present",
     summary: "Database course using MySQL.",
     tags: ["MySQL", "Databases"],
-    details: [{ text: "1st Sem. 2026-2027 (1 section)" }],
+    details: [{ text: "1st Sem. 2026-2027 (1 section)", year: 2026 }],
   },
   {
     id: "teaching-salesforce",
@@ -242,7 +242,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2023,
     endYear: 2024,
     summary: "Facilitated Salesforce CRM elective training.",
-    details: [{ text: "1st Sem. 2023-2024 (2 sections)" }],
+    details: [{ text: "1st Sem. 2023-2024 (2 sections)", year: 2023 }],
   },
   {
     id: "teaching-emptech",
@@ -252,7 +252,7 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2019,
     endYear: 2020,
     summary: "Senior high school service subject.",
-    details: [{ text: "1st Sem. 2019-2020 (2 sections)" }],
+    details: [{ text: "1st Sem. 2019-2020 (2 sections)", year: 2019 }],
   },
   {
     id: "teaching-gap-2024",

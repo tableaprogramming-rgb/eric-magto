@@ -4,11 +4,22 @@ export interface CVTab {
   id: string;
   label: string;
   categories: Category[];
+  style: "timeline" | "bullets";
 }
 
 export const CV_TABS: CVTab[] = [
-  { id: "professional", label: "Professional Experience", categories: ["academic", "work"] },
-  { id: "teaching", label: "Teaching", categories: ["teaching"] },
-  { id: "research", label: "Research and Patent", categories: ["research", "patent", "advisory"] },
-  { id: "other", label: "Other Engagement", categories: ["mentoring", "judging", "training"] },
+  { id: "professional", label: "Professional Experience", categories: ["academic", "work"], style: "timeline" },
+  { id: "teaching", label: "Teaching", categories: ["teaching"], style: "bullets" },
+  {
+    id: "research",
+    label: "Research and Patent",
+    categories: ["research", "patent", "advisory"],
+    style: "bullets",
+  },
+  {
+    id: "other",
+    label: "Other Engagement",
+    categories: ["mentoring", "judging", "training"],
+    style: "bullets",
+  },
 ];
