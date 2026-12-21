@@ -1,33 +1,47 @@
 import type { TimelineEntry } from "./types";
 
 /**
- * Teaching subjects grouped by level and ordered from introductory to advanced.
+ * Teaching subjects grouped by level and ordered from most advanced (top) to introductory (bottom).
  * Reorder the ids here to change the order on the Teaching tab.
  */
 export const TEACHING_LEVELS: { label: string; ids: string[] }[] = [
   {
-    label: "Introductory",
+    label: "Capstone & Thesis",
     ids: [
-      "teaching-emptech",
-      "teaching-fit",
-      "teaching-prog1",
-      "teaching-ecprog",
-      "teaching-prog2",
-      "teaching-dva",
-      "teaching-psych29",
+      "teaching-thesis",
+      "teaching-capstone",
+    ],
+  },
+  {
+    label: "Advanced & Electives",
+    ids: [
+      "teaching-nlp",
+      "teaching-techno",
+      "teaching-salesforce",
+      "teaching-om-elec3",
     ],
   },
   {
     label: "Core",
-    ids: ["teaching-discrete-math", "teaching-data-structures", "teaching-im1", "teaching-webdev", "teaching-hci"],
+    ids: [
+      "teaching-hci",
+      "teaching-webdev",
+      "teaching-im1",
+      "teaching-data-structures",
+      "teaching-discrete-math",
+    ],
   },
   {
-    label: "Advanced & Electives",
-    ids: ["teaching-om-elec3", "teaching-salesforce", "teaching-techno", "teaching-nlp"],
-  },
-  {
-    label: "Capstone & Thesis",
-    ids: ["teaching-capstone", "teaching-thesis"],
+    label: "Introductory",
+    ids: [
+      "teaching-psych29",
+      "teaching-dva",
+      "teaching-prog2",
+      "teaching-ecprog",
+      "teaching-prog1",
+      "teaching-fit",
+      "teaching-emptech",
+    ],
   },
 ];
 
