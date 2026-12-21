@@ -594,6 +594,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-powerbi",
+    affiliation: "geniihut",
     category: "training",
     title: "BI Skillcamp Power BI Workshop",
     subtitle: "Eskwelabs",
@@ -603,6 +604,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-azure-databricks",
+    affiliation: "geniihut",
     category: "training",
     title: "Azure Databricks Workshop",
     startYear: 2019,
