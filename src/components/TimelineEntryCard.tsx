@@ -1,7 +1,3 @@
-"use client";
-
-import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
 import { CATEGORY_META, type TimelineEntry } from "@/lib/types";
 import DetailList from "./DetailList";
 import Tags from "./Tags";
@@ -13,7 +9,6 @@ function formatRange(entry: TimelineEntry) {
 }
 
 export default function TimelineEntryCard({ entry }: { entry: TimelineEntry }) {
-  const [expanded, setExpanded] = useState(false);
   const meta = CATEGORY_META[entry.category];
   const hasDetails = Boolean(entry.details && entry.details.length > 0);
 
@@ -51,36 +46,10 @@ export default function TimelineEntryCard({ entry }: { entry: TimelineEntry }) {
         {entry.tags && entry.tags.length > 0 && <Tags tags={entry.tags} className="mt-3" />}
 
         {hasDetails && (
-          <>
-            <button
-              type="button"
-              onClick={() => setExpanded((v) => !v)}
-              className="mt-3 rounded text-xs font-medium text-blue-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-blue-400 print:hidden"
-              aria-expanded={expanded}
-            >
-              {expanded ? "Hide details" : "Show details"}
-            </button>
-            <div className="print:hidden">
-              <AnimatePresence initial={false}>
-                {expanded && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    transition={{ duration: 0.2, ease: "easeInOut" }}
-                    className="overflow-hidden"
-                  >
-                    <DetailList
-                      details={entry.details!}
-                      className="mt-3 space-y-2 border-t border-zinc-100 pt-3 dark:border-zinc-800"
-                    />
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
-            {/* Printed CVs always show the full details. */}
-            <DetailList details={entry.details!} className="mt-2 hidden print:block" />
-          </>
+          <DetailList
+            details={entry.details!}
+            className="mt-3 space-y-2 border-t border-zinc-100 pt-3 dark:border-zinc-800 print:mt-2 print:border-0 print:pt-0"
+          />
         )}
       </div>
     </li>
