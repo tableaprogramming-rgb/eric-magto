@@ -9,6 +9,7 @@ export interface BulletRow {
   details?: DetailItem[];
   link?: TimelineEntry["link"];
   affiliation?: TimelineEntry["affiliation"];
+  role?: string;
 }
 
 export interface BulletYearGroup {
@@ -52,6 +53,7 @@ export function buildBulletGroups(entries: TimelineEntry[]): BulletYearGroup[] {
         details: entry.details,
         link: entry.link,
         affiliation: entry.affiliation,
+        role: entry.role,
       });
     }
   }

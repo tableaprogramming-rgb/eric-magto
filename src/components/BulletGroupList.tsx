@@ -11,13 +11,22 @@ function BulletRowItem({ row }: { row: BulletRow }) {
 
   return (
     <li className="py-3 break-inside-avoid print:py-1.5">
-      {affiliation && (
-        <span
-          title={affiliation.name}
-          className={`mb-1.5 inline-flex rounded-full px-2 py-0.5 text-[11px] font-medium ring-1 ring-inset print:bg-transparent ${affiliation.className}`}
-        >
-          {affiliation.label}
-        </span>
+      {(row.role || affiliation) && (
+        <div className="mb-1.5 flex flex-wrap items-center gap-1.5">
+          {row.role && (
+            <span className="inline-flex rounded-full bg-blue-600 px-2 py-0.5 text-[11px] font-semibold text-white dark:bg-blue-500 print:border print:border-zinc-500 print:bg-transparent print:text-zinc-900">
+              {row.role}
+            </span>
+          )}
+          {affiliation && (
+            <span
+              title={affiliation.name}
+              className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-medium ring-1 ring-inset print:bg-transparent ${affiliation.className}`}
+            >
+              {affiliation.label}
+            </span>
+          )}
+        </div>
       )}
       <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
         <span className="font-medium text-zinc-900 dark:text-zinc-100">

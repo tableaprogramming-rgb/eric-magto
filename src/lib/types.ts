@@ -31,6 +31,8 @@ export interface TimelineEntry {
   link?: { label: string; url: string };
   /** Organization this entry was done under (shown as a capsule in bullet-style tabs). */
   affiliation?: Affiliation;
+  /** Eric's role on this item (e.g. "Co-author", "Thesis Adviser"), shown as a capsule in bullet-style tabs. */
+  role?: string;
 }
 
 export interface CategoryMeta {
