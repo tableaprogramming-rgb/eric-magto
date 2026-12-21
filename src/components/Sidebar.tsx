@@ -1,8 +1,47 @@
 import { profile } from "@/lib/cv-data";
+import type { ComponentType, ReactNode, SVGProps } from "react";
 import PrintButton from "./PrintButton";
+import {
+  AwardIcon,
+  CodeIcon,
+  GitHubIcon,
+  GraduationCapIcon,
+  LanguagesIcon,
+  LightbulbIcon,
+  LinkedInIcon,
+  MailIcon,
+  MapPinIcon,
+  PhoneIcon,
+} from "./Icons";
 
-const sectionHeading =
-  "text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 print:text-zinc-800";
+type Icon = ComponentType<SVGProps<SVGSVGElement>>;
+
+const iconClass = "h-4 w-4 shrink-0 text-zinc-400 dark:text-zinc-500 print:text-zinc-600";
+
+function linkIcon(url: string): Icon | null {
+  if (url.includes("linkedin.com")) return LinkedInIcon;
+  if (url.includes("github.com")) return GitHubIcon;
+  return null;
+}
+
+/** One contact line: icon on the left, text on the right. */
+function ContactRow({ icon: RowIcon, children }: { icon: Icon; children: ReactNode }) {
+  return (
+    <li className="flex items-start gap-2.5">
+      <RowIcon className={`mt-0.5 ${iconClass}`} />
+      <span className="min-w-0 break-words">{children}</span>
+    </li>
+  );
+}
+
+function SectionHeading({ icon: HeadingIcon, children }: { icon: Icon; children: ReactNode }) {
+  return (
+    <h2 className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 print:text-zinc-800">
+      <HeadingIcon className="h-3.5 w-3.5 shrink-0" />
+      {children}
+    </h2>
+  );
+}
 
 /** Name, tagline and contact details: always at the top of the page. */
 export function ProfileHeader() {
@@ -13,34 +52,40 @@ export function ProfileHeader() {
         <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{profile.tagline}</p>
       </div>
 
-      <div className="space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
-        <p>{profile.location}</p>
-        <p>
-          <a href={`tel:${profile.phone.replace(/\s/g, "")}`} className="hover:text-zinc-900 hover:underline dark:hover:text-zinc-100">
+      <ul className="space-y-1.5 text-sm text-zinc-600 dark:text-zinc-400">
+        <ContactRow icon={MapPinIcon}>{profile.location}</ContactRow>
+        <ContactRow icon={PhoneIcon}>
+          <a
+            href={`tel:${profile.phone.replace(/\s/g, "")}`}
+            className="hover:text-zinc-900 hover:underline dark:hover:text-zinc-100"
+          >
             {profile.phone}
           </a>
-        </p>
+        </ContactRow>
         {profile.emails.map((email) => (
-          <p key={email}>
+          <ContactRow key={email} icon={MailIcon}>
             <a href={`mailto:${email}`} className="hover:text-zinc-900 hover:underline dark:hover:text-zinc-100">
               {email}
             </a>
-          </p>
+          </ContactRow>
         ))}
-        <div className="flex flex-col pt-1">
-          {profile.links.map((link) => (
-            <a
-              key={link.url}
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-blue-700 hover:underline dark:text-blue-400 print:text-zinc-700"
-            >
-              {link.label}
-            </a>
-          ))}
-        </div>
-      </div>
+        {profile.links.map((link) => {
+          const LinkIcon = linkIcon(link.url);
+          return (
+            <li key={link.url} className="flex items-start gap-2.5">
+              {LinkIcon ? <LinkIcon className={`mt-0.5 ${iconClass}`} /> : <span className="w-4 shrink-0" />}
+              <a
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-w-0 break-words text-blue-700 hover:underline dark:text-blue-400 print:text-zinc-700"
+              >
+                {link.label}
+              </a>
+            </li>
+          );
+        })}
+      </ul>
 
       <PrintButton />
     </div>
@@ -52,7 +97,7 @@ export function ProfileDetails() {
   return (
     <div className="space-y-6 print:grid print:grid-cols-2 print:gap-x-8 print:gap-y-4 print:space-y-0">
       <section className="print:col-span-2">
-        <h2 className={sectionHeading}>Education</h2>
+        <SectionHeading icon={GraduationCapIcon}>Education</SectionHeading>
         <div className="mt-2 space-y-1 text-sm text-zinc-700 dark:text-zinc-300">
           <p className="font-medium text-zinc-900 dark:text-zinc-100">
             {profile.education.link ? (
@@ -79,24 +124,27 @@ export function ProfileDetails() {
             <p className="mt-1 text-zinc-600 dark:text-zinc-400">{profile.education.coursework}</p>
           </details>
           <p className="hidden text-zinc-600 print:block">Coursework: {profile.education.coursework}</p>
-          <p className="text-zinc-600 dark:text-zinc-400">Certification: {profile.education.certification}</p>
+          <p className="flex items-start gap-1.5 text-zinc-600 dark:text-zinc-400">
+            <AwardIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400 dark:text-zinc-500" />
+            <span>Certification: {profile.education.certification}</span>
+          </p>
         </div>
       </section>
 
       <section>
-        <h2 className={sectionHeading}>Research Interests</h2>
+        <SectionHeading icon={LightbulbIcon}>Research Interests</SectionHeading>
         <p className="mt-2 text-sm text-zinc-700 dark:text-zinc-300">{profile.researchInterests.join(", ")}</p>
       </section>
 
       <section>
-        <h2 className={sectionHeading}>Spoken Languages</h2>
+        <SectionHeading icon={LanguagesIcon}>Spoken Languages</SectionHeading>
         <p className="mt-2 text-sm text-zinc-700 dark:text-zinc-300">
           {profile.spokenLanguages.map((l) => `${l.language} (${l.level})`).join(", ")}
         </p>
       </section>
 
       <section className="print:col-span-2">
-        <h2 className={sectionHeading}>Technical Skills</h2>
+        <SectionHeading icon={CodeIcon}>Technical Skills</SectionHeading>
         <div className="mt-2 space-y-2 print:grid print:grid-cols-3 print:gap-4 print:space-y-0">
           {profile.technicalSkills.map((group) => (
             <div key={group.group}>
