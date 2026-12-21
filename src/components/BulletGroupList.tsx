@@ -14,7 +14,7 @@ function BulletRowItem({ row }: { row: BulletRow }) {
       {(row.role || affiliation) && (
         <div className="mb-1.5 flex flex-wrap items-center gap-1.5">
           {row.role && (
-            <span className="inline-flex rounded-full bg-blue-100 px-2 py-0.5 text-[11px] font-semibold text-blue-900 dark:bg-blue-500/25 dark:text-blue-200 print:border print:border-zinc-500 print:bg-transparent print:text-zinc-900">
+            <span className="inline-flex rounded-full bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-700 ring-1 ring-inset ring-blue-200 dark:bg-blue-500/15 dark:text-blue-300 dark:ring-blue-400/30 print:border print:border-zinc-500 print:bg-transparent print:text-zinc-900">
               {row.role}
             </span>
           )}
