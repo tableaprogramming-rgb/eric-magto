@@ -283,11 +283,11 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2019,
     endYear: "present",
     summary:
-      "Project manager and systems analyst across client software engagements and Raykan's own in-house product.",
+      "Leads product and technical delivery across Raykan's client software engagements and its in-house HCM product, Kando.",
     tags: ["Python", "Django", "Flask", "PostgreSQL", "MySQL", "Product Management"],
     details: [
       {
-        text: "Served as project manager and systems analyst on four client software engagements, leading requirements gathering, functional requirements documentation, and client coordination from kickoff through delivery",
+        text: "Led product and technical delivery on four client software engagements, driving requirements gathering, functional specifications, and client coordination from kickoff through delivery",
         subItems: [
           "Delivered a warehousing, item-tracking, and quote-generation system for Elite Anywhere, a nationwide white-glove logistics company operating 30+ warehouse locations across the US, Hawaii, the Caribbean, and Mexico, covering customer-facing tracking, warehouse receiving and put-away, and sales quote generation",
           "Delivered a blueprint-driven bill-of-materials and quoting system for Fence Nashville (K&C Fence Company, Nashville, TN), converting canvas-drawn fence layouts into material estimates and customer quotes, with an integrated material inventory system",
