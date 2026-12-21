@@ -6,6 +6,8 @@ import { CV_TABS, type CVTab } from "@/lib/tabs";
 import { buildBulletGroups } from "@/lib/bullets";
 import TimelineEntryCard from "./TimelineEntryCard";
 import BulletGroupList from "./BulletGroupList";
+import SubjectList from "./SubjectList";
+import { buildSubjectGroups } from "@/lib/teaching";
 
 function effectiveEnd(endYear: number | "present") {
   return endYear === "present" ? Infinity : endYear;
@@ -37,6 +39,20 @@ function TabPanelContent({ tab }: { tab: CVTab }) {
             <TimelineEntryCard key={entry.id} entry={entry} />
           ))}
         </ol>
+      </>
+    );
+  }
+
+  if (tab.style === "subjects") {
+    const subjectGroups = buildSubjectGroups(entries);
+    const count = subjectGroups.reduce((sum, g) => sum + g.subjects.length, 0);
+    if (count === 0) return <p className="mt-6 text-sm text-zinc-500">Nothing here yet.</p>;
+    return (
+      <>
+        <p className="mt-3 text-xs text-zinc-400 dark:text-zinc-500 print:hidden">
+          {count} {count === 1 ? "subject" : "subjects"}
+        </p>
+        <SubjectList groups={subjectGroups} />
       </>
     );
   }
