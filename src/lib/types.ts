@@ -59,7 +59,7 @@ export const CATEGORY_META: Record<Category, CategoryMeta> = {
     badge: "bg-blue-50 text-blue-700 ring-1 ring-inset ring-blue-600/20 dark:bg-blue-500/15 dark:text-blue-300 dark:ring-blue-400/30",
   },
   work: {
-    label: "Professional Experience",
+    label: "Industry",
     dot: "bg-emerald-500",
     chipActive: "bg-emerald-600 text-white border-emerald-600",
     chipInactive: "bg-white text-emerald-700 border-emerald-200 hover:bg-emerald-50",
