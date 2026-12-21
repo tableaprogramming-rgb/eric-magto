@@ -131,23 +131,31 @@ export function ProfileDetails() {
 
       <section>
         <SectionHeading icon={LightbulbIcon}>Research Interests</SectionHeading>
-        <p className="mt-2 text-sm text-zinc-700 dark:text-zinc-300">{profile.researchInterests.join(", ")}</p>
+        <Tags tags={profile.researchInterests} className="mt-2" />
       </section>
 
       <section>
         <SectionHeading icon={LanguagesIcon}>Spoken Languages</SectionHeading>
-        <p className="mt-2 text-sm text-zinc-700 dark:text-zinc-300">
-          {profile.spokenLanguages.map((l) => `${l.language} (${l.level})`).join(", ")}
-        </p>
+        <div className="mt-2 flex flex-wrap gap-1.5">
+          {profile.spokenLanguages.map((l) => (
+            <span
+              key={l.language}
+              className="rounded-full bg-zinc-100 px-2 py-0.5 text-[11px] text-zinc-700 dark:bg-zinc-800 dark:text-zinc-200 print:border print:border-zinc-300 print:bg-transparent"
+            >
+              {l.language}
+              <span className="text-zinc-400 dark:text-zinc-500"> · {l.level}</span>
+            </span>
+          ))}
+        </div>
       </section>
 
       <section className="print:col-span-2">
         <SectionHeading icon={CodeIcon}>Technical Skills</SectionHeading>
-        <div className="mt-2 space-y-2 print:grid print:grid-cols-3 print:gap-4 print:space-y-0">
+        <div className="mt-2 space-y-3 print:grid print:grid-cols-3 print:gap-4 print:space-y-0">
           {profile.technicalSkills.map((group) => (
             <div key={group.group}>
-              <p className="text-sm font-medium text-zinc-800 dark:text-zinc-200">{group.group}</p>
-              <p className="text-sm text-zinc-600 dark:text-zinc-400">{group.items.join(", ")}</p>
+              <p className="text-xs font-medium text-zinc-500 dark:text-zinc-400 print:text-zinc-700">{group.group}</p>
+              <Tags tags={group.items} className="mt-1.5" />
             </div>
           ))}
         </div>
