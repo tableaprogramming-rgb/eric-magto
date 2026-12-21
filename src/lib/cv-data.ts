@@ -524,9 +524,10 @@ export const timelineEntries: TimelineEntry[] = [
   // Judging
   {
     id: "judging-wadhwani",
+    affiliation: "usjr",
     category: "judging",
     title: "Technopreneurship Demo Day",
-    subtitle: "Wadhwani Foundation",
+    subtitle: "Event of the USJ-R Technopreneurship class",
     startYear: 2026,
     endYear: 2026,
     summary: "Judge (May 2026).",
@@ -553,6 +554,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-ayo-sikap",
+    affiliation: "usjr",
     category: "training",
     title: "AYO 2023 SIKAP Creative Content Creators Association",
     startYear: 2023,
@@ -561,6 +563,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-flexphd",
+    affiliation: "usjr",
     category: "training",
     title: "FlexPHD: Food is Life Exemplified",
     startYear: 2023,
@@ -569,6 +572,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-coursera-projects",
+    affiliation: "geniihut",
     category: "training",
     title: "Coursera: Initiating and Planning Projects",
     startYear: 2021,
@@ -577,6 +581,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-coursera-infosec",
+    affiliation: "geniihut",
     category: "training",
     title: "Coursera: Information Security Context and Introduction",
     startYear: 2021,
@@ -613,6 +618,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-region7-talks",
+    affiliation: "usjr",
     category: "training",
     title: "Research and Education Talks in Region 7",
     startYear: 2018,
@@ -621,6 +627,8 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-responsible-tech",
+    affiliation: "usjr",
+    role: "Resource Speaker",
     category: "training",
     title: "Responsible Use of Technology Seminar for Grade School Students",
     startYear: 2018,
@@ -629,6 +637,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-infosec-workshop",
+    affiliation: "geniihut",
     category: "training",
     title: "Information Security Workshop",
     startYear: 2018,
