@@ -1,3 +1,5 @@
+import type { Affiliation } from "./affiliations";
+
 export type Category =
   | "academic"
   | "teaching"
@@ -27,6 +29,8 @@ export interface TimelineEntry {
   details?: DetailItem[];
   tags?: string[];
   link?: { label: string; url: string };
+  /** Organization this entry was done under (shown as a capsule in bullet-style tabs). */
+  affiliation?: Affiliation;
 }
 
 export interface CategoryMeta {

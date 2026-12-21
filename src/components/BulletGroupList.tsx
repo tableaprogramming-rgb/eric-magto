@@ -2,15 +2,27 @@
 
 import { useState } from "react";
 import type { BulletRow, BulletYearGroup } from "@/lib/bullets";
+import { AFFILIATIONS } from "@/lib/affiliations";
 import DetailList from "./DetailList";
 import Tags from "./Tags";
 
 function BulletRowItem({ row }: { row: BulletRow }) {
   const [expanded, setExpanded] = useState(false);
   const hasDetails = Boolean(row.details && row.details.length > 0);
+  const affiliation = row.affiliation ? AFFILIATIONS[row.affiliation] : null;
+  // Don't repeat the organization when the subtitle is just its name.
+  const meta = affiliation && row.meta === affiliation.name ? undefined : row.meta;
 
   return (
     <li className="py-3 break-inside-avoid print:py-1.5">
+      {affiliation && (
+        <span
+          title={affiliation.name}
+          className={`mb-1.5 inline-flex rounded-full px-2 py-0.5 text-[11px] font-medium ring-1 ring-inset print:bg-transparent ${affiliation.className}`}
+        >
+          {affiliation.label}
+        </span>
+      )}
       <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
         <span className="font-medium text-zinc-900 dark:text-zinc-100">
           {row.link ? (
@@ -21,7 +33,7 @@ function BulletRowItem({ row }: { row: BulletRow }) {
             row.title
           )}
         </span>
-        {row.meta && <span className="text-sm text-zinc-500 dark:text-zinc-400">{row.meta}</span>}
+        {meta && <span className="text-sm text-zinc-500 dark:text-zinc-400">{meta}</span>}
       </div>
 
       {row.description && <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">{row.description}</p>}

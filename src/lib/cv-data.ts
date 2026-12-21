@@ -325,6 +325,7 @@ export const timelineEntries: TimelineEntry[] = [
   // Research
   {
     id: "research-thesis",
+    affiliation: "usjr",
     category: "research",
     title: "Automatic Recognition of Music Emotion on the Lyrics Using Multinomial Naive Bayes",
     subtitle: "Undergraduate thesis, BS Computer Science, University of San Jose-Recoletos (team of three; adviser Marisa Mahilum)",
@@ -344,6 +345,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "research-industry",
+    affiliation: "geniihut",
     category: "research",
     title: "Industry Research Coordination",
     subtitle: "Geniihut Technologies — client-side project coordinator for Asian Institute of Management capstones",
@@ -364,6 +366,7 @@ export const timelineEntries: TimelineEntry[] = [
   // Patent / intellectual property
   {
     id: "patent-payruler-ai",
+    affiliation: "geniihut",
     category: "patent",
     title: "Intellectual Property Submission — AI Research Initiatives for Payruler",
     subtitle: "Geniihut Technologies",
@@ -381,6 +384,7 @@ export const timelineEntries: TimelineEntry[] = [
   // Capstone & thesis advisory
   {
     id: "advisory-colony",
+    affiliation: "usjr",
     category: "advisory",
     title: "Colony: Swarm Intelligence-Based Misinformation Detection Using Ant Colony-Inspired Multicriteria Credibility Score",
     startYear: 2026,
@@ -389,6 +393,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-submatch",
+    affiliation: "usjr",
     category: "advisory",
     title: "Submatch: Enhancing Recruitment Efficiency Through Automated Candidate Shortlisting Using Word Embedding and Clustering",
     startYear: 2023,
@@ -397,6 +402,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-jquiri",
+    affiliation: "usjr",
     category: "advisory",
     title: "JQuiri: Benchmarking Transformer-based Models on a Proprietary Data Architecture Optimized for Cross-Domain Context and Key Relations to Implement a Natural Language Frontend for SQL Databases",
     startYear: 2023,
@@ -405,6 +411,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-graphicverse",
+    affiliation: "usjr",
     category: "advisory",
     title: "Graphic Verse: A Web Application for Visual and Audio Repository and Assets Collaboration",
     startYear: 2023,
@@ -413,6 +420,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-fitguide",
+    affiliation: "usjr",
     category: "advisory",
     title: "Fit Guide",
     startYear: 2023,
@@ -421,6 +429,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-amplify",
+    affiliation: "usjr",
     category: "advisory",
     title: "Amplify: A Reputation-based Recommender System for YouTuber Selection",
     startYear: 2017,
@@ -442,6 +451,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-phlaven",
+    affiliation: "usjr",
     category: "advisory",
     title: "Phlaven",
     startYear: 2017,
@@ -452,6 +462,7 @@ export const timelineEntries: TimelineEntry[] = [
   // Mentoring
   {
     id: "mentoring-aquaquest-civiconnect",
+    affiliation: "usjr",
     category: "mentoring",
     title: "Team AquaQuest and Team CiviConnect",
     subtitle: "Philippines Startup Challenge 8",
@@ -461,6 +472,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "mentoring-howaiu",
+    affiliation: "usjr",
     category: "mentoring",
     title: "Team Howaiu",
     subtitle: "Transformation Summit Cebu Interschool Hackathon",
@@ -470,6 +482,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "mentoring-carpspace",
+    affiliation: "usjr",
     category: "mentoring",
     title: "Team Carpspace",
     subtitle: "15th SWEEP Boot Camp and Validation",
@@ -479,6 +492,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "mentoring-amplify",
+    affiliation: "usjr",
     category: "mentoring",
     title: "Team Amplify",
     subtitle: "Mobile App Venture Challenge semester mentorship program",
@@ -488,6 +502,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "mentoring-juannation",
+    affiliation: "usjr",
     category: "mentoring",
     title: "Team JuanNation",
     subtitle: "Accenture Program the Future Campus Challenge",
@@ -508,6 +523,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "judging-scsdays",
+    affiliation: "usjr",
     category: "judging",
     title: "SCS Days 2026 Ideathon",
     startYear: 2026,
@@ -518,6 +534,7 @@ export const timelineEntries: TimelineEntry[] = [
   // Training & professional development
   {
     id: "training-research-publishable",
+    affiliation: "usjr",
     category: "training",
     title: "Workshop on Conversion of Research Paper to Publishable Format",
     startYear: 2026,
@@ -558,6 +575,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-oar-charism",
+    affiliation: "usjr",
     category: "training",
     title: "Faculty Inset on Integrating OAR Charism into Online Learning",
     startYear: 2020,
