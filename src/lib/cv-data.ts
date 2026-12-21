@@ -278,7 +278,7 @@ export const timelineEntries: TimelineEntry[] = [
   {
     id: "work-raykan",
     category: "work",
-    title: "Co-founder / Project Manager & Systems Analyst",
+    title: "Co-founder / Technical Product Manager",
     subtitle: "Raykan Technologies",
     startYear: 2019,
     endYear: "present",
