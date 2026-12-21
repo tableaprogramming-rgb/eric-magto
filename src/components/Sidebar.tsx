@@ -1,6 +1,7 @@
 import { profile } from "@/lib/cv-data";
 import type { ComponentType, ReactNode, SVGProps } from "react";
 import PrintButton from "./PrintButton";
+import Tags from "./Tags";
 import {
   AwardIcon,
   CodeIcon,
@@ -116,15 +117,12 @@ export function ProfileDetails() {
           <p className="text-zinc-600 dark:text-zinc-400">{profile.education.school}</p>
           <p className="text-xs text-zinc-500">{profile.education.meta}</p>
           <p>{profile.education.gpa}</p>
-          <details className="group print:hidden">
-            <summary className="cursor-pointer list-none text-xs font-medium text-blue-700 hover:underline dark:text-blue-400 [&::-webkit-details-marker]:hidden">
-              <span className="group-open:hidden">Show relevant coursework</span>
-              <span className="hidden group-open:inline">Hide relevant coursework</span>
-            </summary>
-            <p className="mt-1 text-zinc-600 dark:text-zinc-400">{profile.education.coursework}</p>
-          </details>
-          <p className="hidden text-zinc-600 print:block">Coursework: {profile.education.coursework}</p>
-          <p className="flex items-start gap-1.5 text-zinc-600 dark:text-zinc-400">
+          <div className="pt-2">
+            <p className="text-xs font-medium text-zinc-500 dark:text-zinc-400 print:text-zinc-700">Relevant coursework</p>
+            <Tags tags={profile.education.coursework} className="mt-1.5" />
+            <p className="mt-1.5 text-xs text-zinc-500 dark:text-zinc-400">Capstone: {profile.education.capstone}</p>
+          </div>
+          <p className="flex items-start gap-1.5 pt-2 text-zinc-600 dark:text-zinc-400">
             <AwardIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-zinc-400 dark:text-zinc-500" />
             <span>Certification: {profile.education.certification}</span>
           </p>
