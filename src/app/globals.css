@@ -1,16 +1,18 @@
 @import "tailwindcss";
 
+/* Dark mode is driven by a .dark class on <html> (set from the visitor's choice or their system setting). */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #fafafa;
   --foreground: #171717;
-  color-scheme: light dark;
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #09090b;
-    --foreground: #ededed;
-  }
+:root.dark {
+  --background: #09090b;
+  --foreground: #ededed;
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -32,7 +34,8 @@ body {
   }
 
   /* Always print in light colors, whatever the screen theme. */
-  :root {
+  :root,
+  :root.dark {
     color-scheme: light;
     --background: #ffffff;
     --foreground: #171717;
