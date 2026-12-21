@@ -646,6 +646,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "training-sweepx",
+    affiliation: "usjr",
     category: "training",
     title: "SWEEPx Technopreneurship Trainer-in-Training Workshop",
     startYear: 2017,
