@@ -1,13 +1,9 @@
-"use client";
-
-import { useState } from "react";
 import type { BulletRow, BulletYearGroup } from "@/lib/bullets";
 import { AFFILIATIONS } from "@/lib/affiliations";
 import DetailList from "./DetailList";
 import Tags from "./Tags";
 
 function BulletRowItem({ row }: { row: BulletRow }) {
-  const [expanded, setExpanded] = useState(false);
   const hasDetails = Boolean(row.details && row.details.length > 0);
   const affiliation = row.affiliation ? AFFILIATIONS[row.affiliation] : null;
   // Don't repeat the organization when the subtitle is just its name.
@@ -40,19 +36,7 @@ function BulletRowItem({ row }: { row: BulletRow }) {
 
       {row.tags && row.tags.length > 0 && <Tags tags={row.tags} className="mt-1.5" />}
 
-      {hasDetails && (
-        <>
-          <button
-            type="button"
-            onClick={() => setExpanded((v) => !v)}
-            className="mt-1.5 rounded text-xs font-medium text-blue-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-blue-400 print:hidden"
-            aria-expanded={expanded}
-          >
-            {expanded ? "Hide details" : "Show details"}
-          </button>
-          <DetailList details={row.details!} className={`mt-2 ${expanded ? "" : "hidden print:block"}`} />
-        </>
-      )}
+      {hasDetails && <DetailList details={row.details!} className="mt-2" />}
     </li>
   );
 }
