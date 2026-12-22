@@ -387,17 +387,17 @@ export const timelineEntries: TimelineEntry[] = [
   // Capstone & thesis advisory
   {
     id: "advisory-colony",
-    role: "Thesis Adviser",
+    role: "Capstone Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "Colony: Swarm Intelligence-Based Misinformation Detection Using Ant Colony-Inspired Multicriteria Credibility Score",
     startYear: 2026,
     endYear: "present",
-    summary: "Current thesis advisory project.",
+    summary: "Current capstone advisory project.",
   },
   {
     id: "advisory-submatch",
-    role: "Capstone / Thesis Adviser",
+    role: "Thesis Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "Submatch: Enhancing Recruitment Efficiency Through Automated Candidate Shortlisting Using Word Embedding and Clustering",
@@ -407,7 +407,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-jquiri",
-    role: "Capstone / Thesis Adviser",
+    role: "Thesis Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "JQuiri: Benchmarking Transformer-based Models on a Proprietary Data Architecture Optimized for Cross-Domain Context and Key Relations to Implement a Natural Language Frontend for SQL Databases",
@@ -417,7 +417,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-graphicverse",
-    role: "Capstone / Thesis Adviser",
+    role: "Capstone Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "Graphic Verse: A Web Application for Visual and Audio Repository and Assets Collaboration",
@@ -427,7 +427,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-fitguide",
-    role: "Capstone / Thesis Adviser",
+    role: "Thesis Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "Fit Guide",
@@ -437,7 +437,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-amplify",
-    role: "Capstone / Thesis Adviser",
+    role: "Capstone Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "Amplify: A Reputation-based Recommender System for YouTuber Selection",
@@ -460,7 +460,7 @@ export const timelineEntries: TimelineEntry[] = [
   },
   {
     id: "advisory-phlaven",
-    role: "Capstone / Thesis Adviser",
+    role: "Capstone Adviser",
     affiliation: "usjr",
     category: "advisory",
     title: "Phlaven",
@@ -530,7 +530,7 @@ export const timelineEntries: TimelineEntry[] = [
     subtitle: "Event of the USJ-R Technopreneurship class",
     startYear: 2026,
     endYear: 2026,
-    summary: "Judge (May 2026).",
+    summary: "Served as a judge (May 2026).",
   },
   {
     id: "judging-scsdays",
@@ -539,7 +539,7 @@ export const timelineEntries: TimelineEntry[] = [
     title: "SCS Days 2026 Ideathon",
     startYear: 2026,
     endYear: 2026,
-    summary: "Judge (April 2026).",
+    summary: "Served as a judge (April 2026).",
   },
 
   // Training & professional development
