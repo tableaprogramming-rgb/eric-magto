@@ -679,6 +679,15 @@ export const projects: Project[] = [
     links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/transcriptor-lite" }],
   },
   {
+    id: "teaching-load",
+    group: "Open Source",
+    title: "Teaching Load Scheduler",
+    description:
+      "Browser-only app that helps a department chair assign faculty teaching loads: it matches teachers to scheduled classes within their target units and preferred times, avoids double-booking, flags conflicts and exports the final schedule as a PDF.",
+    tags: ["React", "TypeScript", "Vite", "Scheduling"],
+    links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/teaching-load" }],
+  },
+  {
     id: "lesson-web1",
     group: "Lessons",
     title: "Web Fundamentals",
