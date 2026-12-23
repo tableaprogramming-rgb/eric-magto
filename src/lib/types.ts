@@ -108,3 +108,13 @@ export const CATEGORY_META: Record<Category, CategoryMeta> = {
     badge: "bg-slate-50 text-slate-700 ring-1 ring-inset ring-slate-600/20 dark:bg-slate-500/15 dark:text-slate-300 dark:ring-slate-400/30",
   },
 };
+
+export interface Project {
+  id: string;
+  /** Heading the project is listed under on the Projects tab. */
+  group: "Open Source" | "Lessons";
+  title: string;
+  description: string;
+  tags?: string[];
+  links: { label: string; url: string }[];
+}

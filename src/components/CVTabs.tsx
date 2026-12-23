@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
-import { timelineEntries } from "@/lib/cv-data";
+import { projects, timelineEntries } from "@/lib/cv-data";
 import { CV_TABS, type CVTab } from "@/lib/tabs";
 import { buildBulletGroups } from "@/lib/bullets";
 import TimelineEntryCard from "./TimelineEntryCard";
 import BulletGroupList from "./BulletGroupList";
 import SubjectList from "./SubjectList";
+import ProjectList from "./ProjectList";
 import { buildSubjectGroups } from "@/lib/teaching";
 
 function effectiveEnd(endYear: number | "present") {
@@ -39,6 +40,17 @@ function TabPanelContent({ tab }: { tab: CVTab }) {
             <TimelineEntryCard key={entry.id} entry={entry} />
           ))}
         </ol>
+      </>
+    );
+  }
+
+  if (tab.style === "projects") {
+    return (
+      <>
+        <p className="mt-3 text-xs text-zinc-400 dark:text-zinc-500 print:hidden">
+          {projects.length} {projects.length === 1 ? "project" : "projects"}
+        </p>
+        <ProjectList projects={projects} />
       </>
     );
   }
@@ -84,6 +96,18 @@ export default function CVTabs() {
     window.addEventListener("hashchange", sync);
     return () => window.removeEventListener("hashchange", sync);
   }, []);
+
+  // On narrow screens the tab row scrolls sideways: keep the active tab in view without moving the page.
+  useEffect(() => {
+    const index = CV_TABS.findIndex((tab) => tab.id === activeTabId);
+    const button = tabRefs.current[index];
+    const list = button?.parentElement;
+    if (!button || !list) return;
+    const left = button.offsetLeft - list.offsetLeft;
+    const right = left + button.offsetWidth;
+    if (left < list.scrollLeft) list.scrollLeft = left - 16;
+    else if (right > list.scrollLeft + list.clientWidth) list.scrollLeft = right - list.clientWidth + 16;
+  }, [activeTabId]);
 
   function selectTab(id: string) {
     setActiveTabId(id);

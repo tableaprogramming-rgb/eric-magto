@@ -4,7 +4,7 @@ export interface CVTab {
   id: string;
   label: string;
   categories: Category[];
-  style: "timeline" | "bullets" | "subjects";
+  style: "timeline" | "bullets" | "subjects" | "projects";
 }
 
 export const CV_TABS: CVTab[] = [
@@ -22,4 +22,5 @@ export const CV_TABS: CVTab[] = [
     categories: ["mentoring", "judging", "training"],
     style: "bullets",
   },
+  { id: "projects", label: "Projects", categories: [], style: "projects" },
 ];

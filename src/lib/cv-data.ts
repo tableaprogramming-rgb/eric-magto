@@ -1,4 +1,4 @@
-import type { TimelineEntry } from "./types";
+import type { Project, TimelineEntry } from "./types";
 
 export const profile = {
   name: "Eric Villarmea Magto",
@@ -652,5 +652,48 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2017,
     endYear: 2017,
     summary: "November 2017.",
+  },
+];
+
+/** Shown on the Projects tab, in this order within each group. */
+export const projects: Project[] = [
+  {
+    id: "textmd-to-qti",
+    group: "Open Source",
+    title: "textmd-to-qti",
+    description:
+      "Converts quiz questions written in plain text or Markdown into QTI packages that can be imported into learning management systems. Published on PyPI.",
+    tags: ["Python", "QTI", "PyPI"],
+    links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/textmd-to-qti" }],
+  },
+  {
+    id: "transcriptor-lite",
+    group: "Open Source",
+    title: "transcriptor-lite",
+    description: "A lightweight version of the meeting transcriptor I worked on, for transcribing recorded meetings.",
+    tags: ["Transcription"],
+    links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/transcriptor-lite" }],
+  },
+  {
+    id: "lesson-web1",
+    group: "Lessons",
+    title: "Web Fundamentals",
+    description: "An interactive web fundamentals lesson, built in HTML.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    links: [
+      { label: "Open lesson", url: "https://tableaprogramming-rgb.github.io/lesson-web1/" },
+      { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/lesson-web1" },
+    ],
+  },
+  {
+    id: "lesson-dva",
+    group: "Lessons",
+    title: "Digital Visual Arts",
+    description: "A digital visual arts lesson, built in HTML.",
+    tags: ["HTML", "Digital Visual Arts"],
+    links: [
+      { label: "Open lesson", url: "https://tableaprogramming-rgb.github.io/lesson-dva/" },
+      { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/lesson-dva" },
+    ],
   },
 ];
