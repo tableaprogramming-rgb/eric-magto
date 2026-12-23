@@ -700,4 +700,16 @@ export const projects: Project[] = [
       { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/lesson-dva" },
     ],
   },
+  {
+    id: "methodology-diagram-guide",
+    group: "Lessons",
+    title: "Methodology Diagram Guide",
+    description:
+      "A guide for creating clear methodology diagrams for NLP research, with Mermaid examples, best practices and a checklist before submission.",
+    tags: ["Research Methods", "NLP", "Mermaid"],
+    links: [
+      { label: "Open lesson", url: "https://tableaprogramming-rgb.github.io/methodology-diagram-guide/" },
+      { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/methodology-diagram-guide" },
+    ],
+  },
 ];
