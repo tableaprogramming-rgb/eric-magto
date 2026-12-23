@@ -660,18 +660,22 @@ export const projects: Project[] = [
   {
     id: "textmd-to-qti",
     group: "Open Source",
-    title: "textmd-to-qti",
+    title: "Text-to-QTI",
     description:
-      "Converts quiz questions written in plain text or Markdown into QTI packages that can be imported into learning management systems. Published on PyPI.",
-    tags: ["Python", "QTI", "PyPI"],
-    links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/textmd-to-qti" }],
+      "Python command-line tool that converts Markdown quiz files into QTI 1.2 packages for Canvas LMS, with syntax validation and support for multiple-choice and true/false questions.",
+    tags: ["Python", "CLI", "QTI", "Canvas LMS"],
+    links: [
+      { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/textmd-to-qti" },
+      { label: "PyPI", url: "https://pypi.org/project/text-to-qti/" },
+    ],
   },
   {
     id: "transcriptor-lite",
     group: "Open Source",
-    title: "transcriptor-lite",
-    description: "A lightweight version of the meeting transcriptor I worked on, for transcribing recorded meetings.",
-    tags: ["Transcription"],
+    title: "Transcriptor Lite",
+    description:
+      "Lightweight command-line tool that transcribes meetings, lectures and other audio into timestamped SRT subtitles using OpenAI Whisper, with language detection and optional translation.",
+    tags: ["Python", "CLI", "OpenAI Whisper", "Speech-to-Text"],
     links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/transcriptor-lite" }],
   },
   {
