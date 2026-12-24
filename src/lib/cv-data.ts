@@ -721,4 +721,16 @@ export const projects: Project[] = [
       { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/methodology-diagram-guide" },
     ],
   },
+  {
+    id: "lesson-nlp",
+    group: "Lessons",
+    title: "Natural Language Processing",
+    description:
+      "Course site for Deep Learning for NLP, from classical NLP through neural networks and large language models to LLM agents and evaluation, with self-study material and application ideas.",
+    tags: ["NLP", "Deep Learning", "LLMs", "HTML"],
+    links: [
+      { label: "Open lesson", url: "https://tableaprogramming-rgb.github.io/lesson-nlp/" },
+      { label: "GitHub", url: "https://github.com/tableaprogramming-rgb/lesson-nlp" },
+    ],
+  },
 ];
