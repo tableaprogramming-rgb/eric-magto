@@ -688,6 +688,15 @@ export const projects: Project[] = [
     links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/teaching-load" }],
   },
   {
+    id: "concat-automation",
+    group: "Open Source",
+    title: "Concat Editor Automation",
+    description:
+      "Conversational AI video editor: describe an edit in plain language and Claude transcribes the footage, trims dead air and adds captions through the Concat editor's API, returning a live project you can keep editing by hand instead of a flattened MP4.",
+    tags: ["Claude", "Node.js", "Whisper", "Video Editing"],
+    links: [{ label: "GitHub", url: "https://github.com/tableaprogramming-rgb/concat-automation" }],
+  },
+  {
     id: "lesson-web1",
     group: "Lessons",
     title: "Web Fundamentals",
