@@ -12,7 +12,7 @@ export const CV_TABS: CVTab[] = [
   { id: "teaching", label: "Teaching", categories: ["teaching"], style: "subjects" },
   {
     id: "research",
-    label: "Research and Patent",
+    label: "Research and IP",
     categories: ["research", "patent", "advisory"],
     style: "bullets",
   },

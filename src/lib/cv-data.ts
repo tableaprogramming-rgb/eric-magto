@@ -36,6 +36,7 @@ export const profile = {
     { group: "Languages and Frameworks", items: ["Python", "Django", "Flask", "C", "C#", "JavaScript"] },
     { group: "Databases", items: ["PostgreSQL", "MySQL"] },
     { group: "AI", items: ["Applied Machine Learning", "Data Science", "Natural Language Processing"] },
+    { group: "AI Tools", items: ["Claude", "Gemini"] },
   ],
   spokenLanguages: [
     { language: "English", level: "Proficient" },
@@ -283,11 +284,11 @@ export const timelineEntries: TimelineEntry[] = [
     startYear: 2019,
     endYear: "present",
     summary:
-      "Leads product and technical delivery across Raykan's client software engagements and its in-house HCM product, Kando.",
+      "Leads requirements, specifications, and client coordination across Raykan's client software engagements and its in-house HCM product, Kando.",
     tags: ["Python", "Django", "Flask", "PostgreSQL", "MySQL", "Product Management"],
     details: [
       {
-        text: "Led product and technical delivery on four client software engagements, driving requirements gathering, functional specifications, and client coordination from kickoff through delivery",
+        text: "Led requirements gathering, functional specifications, and client coordination on four client software engagements, from kickoff through delivery",
         subItems: [
           "Delivered a warehousing, item-tracking, and quote-generation system for Elite Anywhere, a nationwide white-glove logistics company operating 30+ warehouse locations across the US, Hawaii, the Caribbean, and Mexico, covering customer-facing tracking, warehouse receiving and put-away, and sales quote generation",
           "Delivered a blueprint-driven bill-of-materials and quoting system for Fence Nashville (K&C Fence Company, Nashville, TN), converting canvas-drawn fence layouts into material estimates and customer quotes, with an integrated material inventory system",
@@ -295,9 +296,11 @@ export const timelineEntries: TimelineEntry[] = [
       },
       {
         text: "Served as Technical Product Manager for Kando, Raykan's first in-house software product, a cloud-based Human Capital Management System spanning time and attendance (doTime), payroll (doPayroll), and employee records (doRecord), launched January 2026",
+        link: { label: "raykan.co/kando", url: "https://www.raykan.co/kando" },
         subItems: [
           "Finalized the project's functional specifications",
           "Tracked the project's progress from specification through launch",
+          "Wrote the user manual and support customers directly; Kando has around 50 users across several organizations",
         ],
       },
     ],
@@ -313,7 +316,7 @@ export const timelineEntries: TimelineEntry[] = [
     summary: "Project management and R&D leadership for Payruler, Geniihut's flagship HR application.",
     details: [
       {
-        text: "Led three AI research initiatives for Payruler, Geniihut's flagship application, from concept through proof-of-concept and intellectual property submission, overseeing requirements, design validation, and cross-functional coordination across the project lifecycle",
+        text: "Led three AI research initiatives for Payruler, Geniihut's flagship application, as project lead and co-inventor, from concept through proof of concept and into the intellectual property filing process, overseeing requirements, design validation, and cross-functional coordination across the project lifecycle",
       },
       { text: "Directed project design for an applicant tracking system that applied the talent recruitment research to a new business use case" },
       { text: "Directed project design for Payruler Version 2, including its design system and requirements, conceived to resolve business and technical challenges encountered in the prior version" },
@@ -368,18 +371,18 @@ export const timelineEntries: TimelineEntry[] = [
   // Patent / intellectual property
   {
     id: "patent-payruler-ai",
-    role: "Co-inventor",
+    role: "Project Lead and Co-inventor",
     affiliation: "geniihut",
     category: "patent",
-    title: "Intellectual Property Submission — AI Research Initiatives for Payruler",
+    title: "Intellectual Property Filing — AI Research Initiatives for Payruler",
     subtitle: "Geniihut Technologies",
     startYear: 2018,
     endYear: 2022,
     summary:
-      "Led three AI research initiatives for Payruler from concept through proof-of-concept to formal intellectual property submission.",
+      "Led three AI research initiatives for Payruler from concept through proof of concept and into the intellectual property filing process.",
     details: [
       {
-        text: "Oversaw requirements, design validation, and cross-functional coordination across the project lifecycle for all three initiatives, carrying each through to intellectual property submission",
+        text: "Oversaw requirements, design validation, and cross-functional coordination for all three initiatives. The filing was still in process when I left Geniihut in 2022",
       },
     ],
   },
@@ -527,10 +530,11 @@ export const timelineEntries: TimelineEntry[] = [
     affiliation: "usjr",
     category: "judging",
     title: "Technopreneurship Demo Day",
-    subtitle: "Event of the USJ-R Technopreneurship class",
+    role: "Organizer",
+    subtitle: "Culminating activity of the USJ-R Technopreneurship course",
     startYear: 2026,
     endYear: 2026,
-    summary: "Served as a judge (May 2026).",
+    summary: "Organized the event as the subject teacher (May 2026).",
   },
   {
     id: "judging-scsdays",
@@ -539,7 +543,8 @@ export const timelineEntries: TimelineEntry[] = [
     title: "SCS Days 2026 Ideathon",
     startYear: 2026,
     endYear: 2026,
-    summary: "Served as a judge (April 2026).",
+    role: "Judge",
+    summary: "April 2026.",
   },
 
   // Training & professional development

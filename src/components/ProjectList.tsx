@@ -17,6 +17,9 @@ function ExternalIcon({ className = "h-3.5 w-3.5" }: { className?: string }) {
 export default function ProjectList({ projects }: { projects: Project[] }) {
   return (
     <div className="mt-6 space-y-8 print:mt-2 print:space-y-4">
+      <p className="text-sm text-zinc-600 dark:text-zinc-400">
+        I define the concept, requirements and technical details, and review the result. The code is written with Claude.
+      </p>
       {GROUP_ORDER.map((group) => {
         const items = projects.filter((p) => p.group === group);
         if (items.length === 0) return null;

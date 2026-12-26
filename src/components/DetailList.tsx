@@ -6,6 +6,19 @@ export default function DetailList({ details, className = "" }: { details: Detai
       {details.map((detail, i) => (
         <li key={i} className="list-disc marker:text-zinc-400 dark:marker:text-zinc-600">
           {detail.text}
+          {detail.link && (
+            <>
+              {" "}
+              <a
+                href={detail.link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-700 hover:underline dark:text-blue-400 print:text-zinc-700"
+              >
+                {detail.link.label}
+              </a>
+            </>
+          )}
           {detail.subItems && detail.subItems.length > 0 && (
             <ul className="mt-1.5 space-y-1 pl-4">
               {detail.subItems.map((sub, j) => (
