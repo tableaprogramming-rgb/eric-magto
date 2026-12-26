@@ -303,6 +303,9 @@ export const timelineEntries: TimelineEntry[] = [
           "Wrote the user manual and support customers directly; Kando has around 50 users across several organizations",
         ],
       },
+      {
+        text: "Screened, interviewed and selected interns and staff, and supervised about 20 software team interns a year in systems analysis, UI/UX, quality assurance and R&D, from training plans and orientation to project assessment",
+      },
     ],
     link: { label: "raykan.co", url: "https://www.raykan.co/" },
   },
@@ -322,6 +325,9 @@ export const timelineEntries: TimelineEntry[] = [
       { text: "Directed project design for Payruler Version 2, including its design system and requirements, conceived to resolve business and technical challenges encountered in the prior version" },
       { text: "Designed the data pipeline to operationalize the employee attrition model within Payruler's production environment" },
       { text: "Conducted a separate research study on Geniihut's profit and loss performance" },
+      {
+        text: "Screened, interviewed and selected interns, and supervised about 20 software team interns a year in systems analysis, UI/UX, quality assurance and R&D, from training plans and orientation to project assessment",
+      },
     ],
   },
 
